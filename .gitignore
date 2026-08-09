@@ -1,3 +1,9 @@
 target/
 .idea/
 *.class
+
+stress_workspace/input.txt
+stress_workspace/brute_output.txt
+stress_workspace/opt_output.txt
+stress_workspace/failed_cases.txt
+stress_workspace/classes/
